@@ -22,6 +22,13 @@ https://github.com/user-attachments/assets/834deb51-70ce-418e-8337-3ee6819ac681
 
 <img width="2559" height="1439" alt="GameScreenshot3" src="https://github.com/user-attachments/assets/e1ae9960-e484-4a82-bdb8-3e6bf67913a3" />
 
+## ⬇️ Download
+
+🎮 **[Download Dungeon Escape v1.0 for Windows](https://github.com/paulvenetidis/Dungeon-Escape/releases/download/v1.0/DungeonEscape-v1.0-Windows.zip)**
+
+Extract the ZIP file and run `Dungeon Escape.exe`.
+
+> **Windows only.**
 
 ## 🕹️ Controls
 
